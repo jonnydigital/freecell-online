@@ -557,7 +557,7 @@ export default function SeahavenTipsPage() {
           <ContentBody variant="dark" className="grid gap-4 md:grid-cols-3">
             <ContentLinkCard href="/seahaven/how-to-play" title="How to Play Seahaven" description="Complete rules, setup, and foundation mechanics explained." />
             <ContentLinkCard href="/seahaven" title="Play Seahaven Towers" description="Put these tips into practice with free online Seahaven Towers." />
-            <ContentLinkCard href="/tips" title="FreeCell Tips" description="Tips for the classic FreeCell game — Seahaven's closest cousin." />
+            <ContentLinkCard href="/seahaven/strategy" title="Seahaven Towers Strategy" description="In-depth strategy guide for advanced Seahaven Towers play." />
           </ContentBody>
         </CardSection>
       </div>

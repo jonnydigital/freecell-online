@@ -399,7 +399,7 @@ export default function PenguinTipsPage() {
           <ContentBody variant="dark" className="grid gap-4 md:grid-cols-3">
             <ContentLinkCard href="/penguin/how-to-play" title="How to Play Penguin" description="Complete rules, beak card mechanics, and setup explained." />
             <ContentLinkCard href="/penguin" title="Play Penguin Solitaire" description="Put these tips into practice online for free." />
-            <ContentLinkCard href="/solitaire-types" title="All Solitaire Types" description="Explore 20+ solitaire variants and find your next game." />
+            <ContentLinkCard href="/penguin/strategy" title="Penguin Solitaire Strategy" description="In-depth strategy guide for advanced Penguin Solitaire play." />
           </ContentBody>
         </CardSection>
       </div>

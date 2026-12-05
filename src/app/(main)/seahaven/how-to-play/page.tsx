@@ -456,6 +456,12 @@ export default function SeahavenHowToPlay() {
               — Try it now, free online
             </li>
             <li>
+              <Link href="/seahaven/strategy" className="text-[#D4AF37] hover:underline">
+                Seahaven Towers Strategy
+              </Link>{" "}
+              — Winning tactics and planning tips
+            </li>
+            <li>
               <Link href="/bakers-game/how-to-play" className="text-[#D4AF37] hover:underline">
                 How to Play Baker&apos;s Game
               </Link>{" "}

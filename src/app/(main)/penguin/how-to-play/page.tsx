@@ -364,6 +364,12 @@ export default function PenguinHowToPlay() {
               &mdash; Start a game now
             </li>
             <li>
+              <Link href="/penguin/strategy" className="text-[#D4AF37] hover:underline">
+                Penguin Solitaire Strategy
+              </Link>{" "}
+              &mdash; Winning tactics and planning tips
+            </li>
+            <li>
               <Link href="/canfield" className="text-[#D4AF37] hover:underline">
                 Canfield Solitaire
               </Link>{" "}

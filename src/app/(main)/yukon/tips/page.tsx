@@ -530,7 +530,7 @@ export default function YukonTipsPage() {
           <ContentBody variant="dark" className="grid gap-4 md:grid-cols-3">
             <ContentLinkCard href="/yukon/how-to-play" title="How to Play Yukon" description="Complete rules, setup, and group-move mechanics explained." />
             <ContentLinkCard href="/yukon" title="Play Yukon Solitaire" description="Put these tips into practice with our free online Yukon game." />
-            <ContentLinkCard href="/klondike/tips" title="Klondike Tips" description="Tips and tricks for the classic Klondike Solitaire game." />
+            <ContentLinkCard href="/yukon/strategy" title="Yukon Solitaire Strategy" description="In-depth strategy guide for advanced Yukon Solitaire play." />
           </ContentBody>
         </CardSection>
       </div>

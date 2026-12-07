@@ -478,7 +478,7 @@ export default function ScorpionTipsPage() {
           <ContentBody variant="dark" className="grid gap-4 md:grid-cols-3">
             <ContentLinkCard href="/scorpion/how-to-play" title="How to Play Scorpion" description="Complete rules, setup, and valid moves for Scorpion Solitaire." />
             <ContentLinkCard href="/scorpion" title="Play Scorpion Solitaire" description="Put these tips into practice with our free online game." />
-            <ContentLinkCard href="/spider/tips" title="Spider Solitaire Tips" description="Tips for Spider — Scorpion's close cousin with different mechanics." />
+            <ContentLinkCard href="/scorpion/strategy" title="Scorpion Solitaire Strategy" description="In-depth strategy guide for advanced Scorpion Solitaire play." />
           </ContentBody>
         </CardSection>
       </div>

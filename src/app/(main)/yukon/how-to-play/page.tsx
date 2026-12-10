@@ -406,6 +406,11 @@ export default function HowToPlayYukonPage() {
           description="Explore the complete guide to solitaire game categories."
           href="/solitaire-types"
         />
+        <ContentLinkCard
+          title="Yukon Strategy"
+          description="Winning tactics for Yukon: expose buried cards and plan foundation runs."
+          href="/yukon/strategy"
+        />
       </CardSection>
     </ContentLayout>
   );

@@ -432,6 +432,12 @@ export default function ScorpionHowToPlay() {
               — Try it now, free online
             </li>
             <li>
+              <Link href="/scorpion/strategy" className="text-[#D4AF37] hover:underline">
+                Scorpion Strategy
+              </Link>{" "}
+              — Winning tactics and common mistakes to avoid
+            </li>
+            <li>
               <Link href="/spider/how-to-play" className="text-[#D4AF37] hover:underline">
                 How to Play Spider Solitaire
               </Link>{" "}

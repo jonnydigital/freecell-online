@@ -275,6 +275,7 @@ export default function IsEveryFreecellGameWinnablePage() {
               <ContentLinkCard href="/tips" title="Tips & Tricks" description="Quick tactical patterns you can apply during live play to improve your win rate." />
               <ContentLinkCard href="/how-to-play" title="How to Play FreeCell" description="Learn the rules and master the interface — from your first deal to confident play." />
               <ContentLinkCard href="/freecell-probability" title="FreeCell Probability & Math" description="The numbers behind winnability -- deal distributions, supermove calculations, and statistical analysis." />
+              <ContentLinkCard href="/freecell-solvability" title="FreeCell Solvability" description="The research deep-dive on which deals are solvable, the unsolvable exceptions, and how solvers prove it." />
             </ContentBody>
         </CardSection>
 

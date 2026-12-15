@@ -860,7 +860,7 @@ export default function FreecellWorldRecordsPage() {
           <ContentBody variant="dark" className="grid gap-4 md:grid-cols-3">
             <ContentLinkCard href="/famous-freecell-deals" title="Famous FreeCell Deals" description="Explore the most iconic games in FreeCell history." />
             <ContentLinkCard href="/hard-freecell-games" title="Hard FreeCell Games" description="See the board patterns that make deals difficult and demand cleaner play." />
-            <ContentLinkCard href="/freecell-game-11982" title="Deal #11982" description="The full story of the only proven unsolvable FreeCell deal." />
+            <ContentLinkCard href="/freecell-solvability" title="FreeCell Solvability" description="The deep-dive on why nearly every FreeCell deal is solvable, and the math that proves it." />
           </ContentBody>
         </CardSection>
 

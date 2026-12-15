@@ -421,7 +421,7 @@ export default function FreecellProbabilityPage() {
           <SectionHeading variant="dark" sub="Read More">Related Guides</SectionHeading>
           <ContentBody variant="dark" className="grid gap-4 md:grid-cols-3">
             <ContentLinkCard href="/is-every-freecell-game-winnable" title="Is Every Game Winnable?" description="The practical answer to FreeCell's most common question, with advice for stuck positions." />
-            <ContentLinkCard href="/freecell-game-11982" title="Deal #11982" description="The full history of the only proven unsolvable deal in the original Microsoft set." />
+            <ContentLinkCard href="/freecell-solvability" title="FreeCell Solvability" description="The deep-dive on why nearly every FreeCell deal is solvable, and the math that proves it." />
             <ContentLinkCard href="/deals" title="Browse Deals" description="Play specific numbered deals and track which ones you have solved." />
             <ContentLinkCard href="/strategy" title="Strategy Guide" description="Turn mathematical understanding into practical tactics for winning more games." />
             <ContentLinkCard href="/statistics" title="Statistics" description="Track your personal win rate and see how it compares to the theoretical maximum." />

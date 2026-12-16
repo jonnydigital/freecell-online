@@ -650,9 +650,9 @@ export default function KlondikeProbabilityPage() {
           <ContentBody variant="dark" className="grid gap-4 md:grid-cols-2">
             <ContentLinkCard
               variant="dark"
-              href="/klondike-mastery"
-              title="Klondike Mastery Guide"
-              description="The strategy playbook that converts probability into better play."
+              href="/klondike-fewest-moves"
+              title="Klondike Fewest Moves"
+              description="Minimum-move records and what efficient, near-optimal Klondike solving looks like."
             />
             <ContentLinkCard
               variant="dark"

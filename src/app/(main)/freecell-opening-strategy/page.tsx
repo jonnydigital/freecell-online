@@ -496,6 +496,11 @@ export default function FreecellOpeningStrategyPage() {
                 </Link>
               </li>
               <li>
+                <Link href="/freecell-endgame-strategy" className="text-[#B8860B] hover:underline text-sm">
+                  FreeCell Endgame Strategy &rarr;
+                </Link>
+              </li>
+              <li>
                 <Link href="/tips" className="text-[#B8860B] hover:underline text-sm">
                   FreeCell Tips &rarr;
                 </Link>

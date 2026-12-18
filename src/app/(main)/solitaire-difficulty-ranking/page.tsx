@@ -957,8 +957,8 @@ export default function SolitaireDifficultyRankingPage() {
               win rates depend on whether the game uses draw-1 or
               draw-3, whether redeals are allowed, and whether the
               solver looks ahead or plays greedily. We try to be
-              explicit about the methodology behind every number we
-              publish, but comparing win rates across sources
+              explicit about the methodology behind{" "}
+              <Link href="/solitaire-win-rates" className="text-[#D4AF37]/85 hover:text-[#D4AF37] hover:underline">every number we publish</Link>, but comparing win rates across sources
               requires care.
             </p>
             <p>

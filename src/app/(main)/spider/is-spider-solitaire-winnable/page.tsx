@@ -146,7 +146,7 @@ export default function IsSpiderSolitaireWinnablePage() {
                   FreeCell
                 </Link>
                 , where nearly every deal has a solution, Spider&apos;s difficulty swings
-                dramatically based on variant.
+                dramatically based on variant. For the full suit-by-suit win rates and solver analysis behind these numbers, see our{' '}<Link href="/spider-winnability" className="text-[#D4AF37] hover:underline">Spider winnability deep-dive</Link>.
               </p>
 
               <div className="mt-8 grid gap-4 md:grid-cols-[1.2fr,0.8fr]">

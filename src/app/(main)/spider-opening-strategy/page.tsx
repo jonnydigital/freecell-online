@@ -665,9 +665,9 @@ export default function SpiderOpeningStrategyPage() {
           <ContentBody variant="dark" className="grid gap-4 md:grid-cols-2">
             <ContentLinkCard
               variant="dark"
-              href="/spider/strategy"
-              title="Spider Strategy Primer"
-              description="Core strategy concepts that build on the opening fundamentals covered here."
+              href="/spider-suit-strategy"
+              title="1-Suit vs 2-Suit vs 4-Suit Strategy"
+              description="How your opening priorities shift as you climb from 1-suit to 2- and 4-suit Spider."
             />
             <ContentLinkCard
               variant="dark"

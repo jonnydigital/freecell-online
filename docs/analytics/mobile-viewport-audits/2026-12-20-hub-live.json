@@ -1,0 +1,231 @@
+{
+  "base": "https://solitairestack.com",
+  "pulledAt": "2026-12-20T14:06:07.433Z",
+  "widths": [
+    1440
+  ],
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 3110
+    }
+  ],
+  "routes": [
+    {
+      "label": "freecell",
+      "path": "/game/1"
+    }
+  ],
+  "screenshotsDir": "docs/analytics/mobile-viewport-audits/2026-12-20-hub-live-screenshots",
+  "markdownReportPath": "docs/analytics/mobile-viewport-audits/2026-12-20-hub-live.md",
+  "summary": {
+    "totalRows": 1,
+    "routeCount": 1,
+    "viewportCount": 1,
+    "failedRows": 0,
+    "passedRows": 1,
+    "deadSpaceCandidates": 0,
+    "maxHorizontalOverflowPx": 0,
+    "maxCrampedTapTargetCount": 2,
+    "maxBlockedInteractiveCount": 0,
+    "runtimeExceptionCount": 0,
+    "consoleErrorCount": 0,
+    "logErrorCount": 0,
+    "rowsWithVisibleNextActionPanel": 0,
+    "expectedNextActionRows": 0,
+    "expectedNextActionPassedRows": 0,
+    "expectedNextActionFailedRows": 0,
+    "expectedNextActionExpectedControls": 0,
+    "expectedNextActionMatchedControls": 0,
+    "expectedNextActionCoveragePct": null,
+    "rowsMissingExpectedNextAction": 0,
+    "rowsWithDisabledExpectedNextAction": 0
+  },
+  "results": [
+    {
+      "label": "freecell",
+      "path": "/game/1",
+      "url": "https://solitairestack.com/game/1",
+      "title": "FreeCell Game #1 — First MS deal (Easy Deal) | Play Free",
+      "h1": "FreeCell Game #1 — First MS deal",
+      "viewport": {
+        "width": 1440,
+        "height": 3110,
+        "scrollWidth": 1440,
+        "scrollHeight": 5677,
+        "devicePixelRatio": 1
+      },
+      "boardFound": true,
+      "boardRect": {
+        "top": 159,
+        "left": 45,
+        "right": 999,
+        "bottom": 763.84,
+        "width": 954,
+        "height": 604.84
+      },
+      "cardCount": 52,
+      "faceCardCount": 52,
+      "backCardCount": 0,
+      "visibleCardCount": 52,
+      "minCardWidth": 113.95,
+      "maxCardWidth": 113.95,
+      "clippedCardCount": 0,
+      "horizontalOverflowPx": 0,
+      "topControlsVisible": true,
+      "bottomControlsVisible": false,
+      "unusedVerticalPx": 2346.15625,
+      "unusedVerticalPct": 75.4,
+      "cascadeCount": 8,
+      "cascadeCards": [
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6
+      ],
+      "visibleInteractiveCount": 18,
+      "nextActionPanelCount": 1,
+      "visibleNextActionPanelCount": 0,
+      "nextActionActions": [],
+      "blockedInteractiveCount": 0,
+      "blockedInteractive": [],
+      "smallTapTargetCount": 6,
+      "crampedTapTargetCount": 2,
+      "smallTapTargets": [
+        {
+          "index": 1,
+          "text": "Switch solitaire game, currently FreeCell",
+          "tag": "button",
+          "rect": {
+            "top": 23.75,
+            "left": 49,
+            "right": 179.89,
+            "bottom": 64.25,
+            "width": 130.89,
+            "height": 40.5
+          }
+        },
+        {
+          "index": 3,
+          "text": "New Deal",
+          "tag": "button",
+          "rect": {
+            "top": 22.5,
+            "left": 869.08,
+            "right": 995,
+            "bottom": 65.5,
+            "width": 125.92,
+            "height": 43
+          }
+        },
+        {
+          "index": 20,
+          "text": "Play Today",
+          "tag": "button",
+          "rect": {
+            "top": 432,
+            "left": 1280.27,
+            "right": 1386,
+            "bottom": 464,
+            "width": 105.73,
+            "height": 32
+          }
+        },
+        {
+          "index": 21,
+          "text": "Previous month",
+          "tag": "button",
+          "rect": {
+            "top": 599,
+            "left": 1053,
+            "right": 1089,
+            "bottom": 635,
+            "width": 36,
+            "height": 36
+          }
+        },
+        {
+          "index": 23,
+          "text": "Dismiss install prompt",
+          "tag": "button",
+          "rect": {
+            "top": 961.89,
+            "left": 1385,
+            "right": 1407,
+            "bottom": 983.89,
+            "width": 22,
+            "height": 22
+          }
+        },
+        {
+          "index": 24,
+          "text": "Install",
+          "tag": "button",
+          "rect": {
+            "top": 1040.89,
+            "left": 1097,
+            "right": 1186.5,
+            "bottom": 1076.89,
+            "width": 89.5,
+            "height": 36
+          }
+        }
+      ],
+      "crampedTapTargets": [
+        {
+          "index": 21,
+          "text": "Previous month",
+          "tag": "button",
+          "rect": {
+            "top": 599,
+            "left": 1053,
+            "right": 1089,
+            "bottom": 635,
+            "width": 36,
+            "height": 36
+          }
+        },
+        {
+          "index": 23,
+          "text": "Dismiss install prompt",
+          "tag": "button",
+          "rect": {
+            "top": 961.89,
+            "left": 1385,
+            "right": 1407,
+            "bottom": 983.89,
+            "width": 22,
+            "height": 22
+          }
+        }
+      ],
+      "deadSpaceLevel": "n/a",
+      "nextActionExpectedControls": [],
+      "nextActionExpectationMisses": [],
+      "nextActionDisabledExpected": [],
+      "nextActionExpectedMatches": [],
+      "failureReasons": [],
+      "stability": {
+        "sampleDelayMs": 350,
+        "boardShiftPx": 0,
+        "maxCardShiftPx": 0,
+        "movedCardCount": 0,
+        "matchedCardCount": 52,
+        "beforeCardCount": 52,
+        "afterCardCount": 52,
+        "cardCountChanged": false
+      },
+      "runtimeExceptionCount": 0,
+      "consoleErrorCount": 0,
+      "logErrorCount": 0,
+      "runtimeExceptions": [],
+      "consoleErrors": [],
+      "logErrors": [],
+      "screenshotPath": "docs/analytics/mobile-viewport-audits/2026-12-20-hub-live-screenshots/freecell-1440x3110.png"
+    }
+  ]
+}

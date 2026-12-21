@@ -863,6 +863,11 @@ export default function FreecellVsSpiderPage() {
                   desc: "See how Spider differs from a stricter same-suit cousin.",
                 },
                 {
+                  href: "/freecell-vs-klondike",
+                  title: "FreeCell vs Klondike",
+                  desc: "How FreeCell stacks up against the other solitaire staple.",
+                },
+                {
                   href: "/strategy",
                   title: "FreeCell Strategy Guide",
                   desc: "Advanced tactics to boost your win rate.",

@@ -406,7 +406,7 @@ export default function FreecellMistakesToAvoidPage() {
         <CardSection variant="dark">
             <SectionHeading variant="dark" sub="Read Next">Keep Improving Your Game</SectionHeading>
             <ContentBody variant="dark" className="grid gap-4 md:grid-cols-2">
-              <ContentLinkCard href="/strategy" title="Strategy Guide" description="The complete strategic framework — opening principles, midgame tactics, and endgame technique." />
+              <ContentLinkCard href="/freecell-opening-strategy" title="Opening Strategy" description="Plan the first moves right — the opening principles that prevent most of the mistakes above." />
               <ContentLinkCard href="/tips" title="Tips & Tricks" description="Quick tactical patterns you can apply during live play without pausing to think." />
               <ContentLinkCard href="/freecell-cheat-sheet" title="FreeCell Cheat Sheet" description="Move priorities and decision flowcharts for quick reference during play." />
               <ContentLinkCard href="/glossary" title="FreeCell Glossary" description="Every term defined — from supermoves to cascades, foundations, and free cells." />

@@ -4,6 +4,7 @@ import ContentLayout from "@/components/ContentLayout";
 import { ContentHero, JsonLd, CtaSection, ContentLinkCard, CardSection, SectionHeading, ContentBody } from "@/components/content";
 import AdUnit from "@/components/AdUnit";
 import AuthorByline from "@/components/content/AuthorByline";
+import Link from "@/components/NetworkLink";
 
 const PAGE_PATH = "/spider-opening-strategy";
 const PUBLISHED_DATE = "2026-04-12";
@@ -557,7 +558,12 @@ export default function SpiderOpeningStrategyPage() {
               reading process you used at the start: identify natural
               pairs, suit clusters, and new short-column candidates.
               The mid-game begins now, and the quality of your opening
-              determines how much room you have to work with.
+              determines how much room you have to work with, right down
+              to how cleanly you can{" "}
+              <Link href="/spider-endgame-strategy" className="text-[#D4AF37] hover:underline">
+                close out the win in the endgame
+              </Link>
+              .
             </p>
           </ContentBody>
         </CardSection>

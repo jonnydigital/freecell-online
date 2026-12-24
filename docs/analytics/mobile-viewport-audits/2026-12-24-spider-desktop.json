@@ -1,0 +1,141 @@
+{
+  "base": "https://playspidersolitaireonline.com",
+  "pulledAt": "2026-12-24T14:06:12.884Z",
+  "widths": [
+    1440
+  ],
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 3110
+    }
+  ],
+  "routes": [
+    {
+      "label": "spider",
+      "path": "/spider"
+    }
+  ],
+  "screenshotsDir": "docs/analytics/mobile-viewport-audits/2026-12-24-spider-desktop-screenshots",
+  "markdownReportPath": "docs/analytics/mobile-viewport-audits/2026-12-24-spider-desktop.md",
+  "summary": {
+    "totalRows": 1,
+    "routeCount": 1,
+    "viewportCount": 1,
+    "failedRows": 0,
+    "passedRows": 1,
+    "deadSpaceCandidates": 0,
+    "maxHorizontalOverflowPx": 0,
+    "maxCrampedTapTargetCount": 0,
+    "maxBlockedInteractiveCount": 0,
+    "runtimeExceptionCount": 0,
+    "consoleErrorCount": 0,
+    "logErrorCount": 0,
+    "rowsWithVisibleNextActionPanel": 0,
+    "expectedNextActionRows": 0,
+    "expectedNextActionPassedRows": 0,
+    "expectedNextActionFailedRows": 0,
+    "expectedNextActionExpectedControls": 0,
+    "expectedNextActionMatchedControls": 0,
+    "expectedNextActionCoveragePct": null,
+    "rowsMissingExpectedNextAction": 0,
+    "rowsWithDisabledExpectedNextAction": 0
+  },
+  "results": [
+    {
+      "label": "spider",
+      "path": "/spider",
+      "url": "https://playspidersolitaireonline.com/spider",
+      "title": "Spider Solitaire | Play Online Free — 1, 2 & 4 Suit",
+      "h1": "Play Spider Solitaire Online — Free, 1, 2 & 4 Suit",
+      "viewport": {
+        "width": 1440,
+        "height": 3110,
+        "scrollWidth": 1440,
+        "scrollHeight": 10165,
+        "devicePixelRatio": 1
+      },
+      "boardFound": true,
+      "boardRect": {
+        "top": 90,
+        "left": 16,
+        "right": 1184,
+        "bottom": 606.14,
+        "width": 1168,
+        "height": 516.14
+      },
+      "cardCount": 63,
+      "faceCardCount": 10,
+      "backCardCount": 53,
+      "visibleCardCount": 63,
+      "minCardWidth": 104.22,
+      "maxCardWidth": 104.22,
+      "clippedCardCount": 0,
+      "horizontalOverflowPx": 0,
+      "topControlsVisible": true,
+      "bottomControlsVisible": false,
+      "unusedVerticalPx": 2503.859375,
+      "unusedVerticalPct": 80.5,
+      "cascadeCount": 10,
+      "cascadeCards": [
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        6
+      ],
+      "visibleInteractiveCount": 18,
+      "nextActionPanelCount": 1,
+      "visibleNextActionPanelCount": 0,
+      "nextActionActions": [],
+      "blockedInteractiveCount": 0,
+      "blockedInteractive": [],
+      "smallTapTargetCount": 1,
+      "crampedTapTargetCount": 0,
+      "smallTapTargets": [
+        {
+          "index": 5,
+          "text": "Switch solitaire game, currently Spider Solitaire",
+          "tag": "button",
+          "rect": {
+            "top": 16.25,
+            "left": 16,
+            "right": 195.41,
+            "bottom": 56.75,
+            "width": 179.41,
+            "height": 40.5
+          }
+        }
+      ],
+      "crampedTapTargets": [],
+      "deadSpaceLevel": "n/a",
+      "nextActionExpectedControls": [],
+      "nextActionExpectationMisses": [],
+      "nextActionDisabledExpected": [],
+      "nextActionExpectedMatches": [],
+      "failureReasons": [],
+      "stability": {
+        "sampleDelayMs": 350,
+        "boardShiftPx": 0,
+        "maxCardShiftPx": 0,
+        "movedCardCount": 0,
+        "matchedCardCount": 9,
+        "beforeCardCount": 63,
+        "afterCardCount": 63,
+        "cardCountChanged": false
+      },
+      "runtimeExceptionCount": 0,
+      "consoleErrorCount": 0,
+      "logErrorCount": 0,
+      "runtimeExceptions": [],
+      "consoleErrors": [],
+      "logErrors": [],
+      "screenshotPath": "docs/analytics/mobile-viewport-audits/2026-12-24-spider-desktop-screenshots/spider-1440x3110.png"
+    }
+  ]
+}

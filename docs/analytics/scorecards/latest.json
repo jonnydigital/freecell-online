@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-25",
   "domains": {
     "playfreecellonline": {
       "sitemapUrls": 132,
@@ -10,12 +10,12 @@
       "blogUrls": 25
     },
     "playklondikeonline": {
-      "sitemapUrls": 60,
-      "blogUrls": 31
+      "sitemapUrls": 61,
+      "blogUrls": 32
     },
     "playspidersolitaireonline": {
-      "sitemapUrls": 56,
-      "blogUrls": 32
+      "sitemapUrls": 57,
+      "blogUrls": 33
     }
   }
 }

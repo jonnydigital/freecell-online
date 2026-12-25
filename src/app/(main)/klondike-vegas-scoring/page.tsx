@@ -571,9 +571,9 @@ export default function KlondikeVegasScoringPage() {
             />
             <ContentLinkCard
               variant="dark"
-              href="/klondike/draw-1-vs-draw-3"
-              title="Draw 1 vs Draw 3"
-              description="Why Draw 3 is the Vegas default and how the math differs."
+              href="/klondike-variants"
+              title="Klondike Variants"
+              description="Yukon, Thoughtful, Westcliff, and more ways to deal Klondike."
             />
           </ContentBody>
         </CardSection>

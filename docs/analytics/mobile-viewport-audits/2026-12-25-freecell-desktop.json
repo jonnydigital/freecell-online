@@ -1,0 +1,582 @@
+{
+  "base": "https://playfreecellonline.com",
+  "pulledAt": "2026-12-25T14:04:05.771Z",
+  "widths": [
+    1440
+  ],
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 3110
+    }
+  ],
+  "routes": [
+    {
+      "label": "freecell",
+      "path": "/game/1"
+    },
+    {
+      "label": "klondike",
+      "path": "/klondike"
+    },
+    {
+      "label": "spider",
+      "path": "/spider"
+    },
+    {
+      "label": "forty-thieves",
+      "path": "/forty-thieves"
+    },
+    {
+      "label": "yukon",
+      "path": "/yukon"
+    }
+  ],
+  "screenshotsDir": "docs/analytics/mobile-viewport-audits/2026-12-25-freecell-desktop-screenshots",
+  "markdownReportPath": "docs/analytics/mobile-viewport-audits/2026-12-25-freecell-desktop.md",
+  "summary": {
+    "totalRows": 5,
+    "routeCount": 5,
+    "viewportCount": 1,
+    "failedRows": 0,
+    "passedRows": 5,
+    "deadSpaceCandidates": 0,
+    "maxHorizontalOverflowPx": 0,
+    "maxCrampedTapTargetCount": 1,
+    "maxBlockedInteractiveCount": 0,
+    "runtimeExceptionCount": 0,
+    "consoleErrorCount": 0,
+    "logErrorCount": 0,
+    "rowsWithVisibleNextActionPanel": 0,
+    "expectedNextActionRows": 0,
+    "expectedNextActionPassedRows": 0,
+    "expectedNextActionFailedRows": 0,
+    "expectedNextActionExpectedControls": 0,
+    "expectedNextActionMatchedControls": 0,
+    "expectedNextActionCoveragePct": null,
+    "rowsMissingExpectedNextAction": 0,
+    "rowsWithDisabledExpectedNextAction": 0
+  },
+  "results": [
+    {
+      "label": "freecell",
+      "path": "/game/1",
+      "url": "https://playfreecellonline.com/game/1",
+      "title": "FreeCell Game #1 — First MS deal (Easy Deal) | Play Free",
+      "h1": "FreeCell Game #1 — First MS deal",
+      "viewport": {
+        "width": 1440,
+        "height": 3110,
+        "scrollWidth": 1440,
+        "scrollHeight": 5371,
+        "devicePixelRatio": 1
+      },
+      "boardFound": true,
+      "boardRect": {
+        "top": 159,
+        "left": 45,
+        "right": 999,
+        "bottom": 763.84,
+        "width": 954,
+        "height": 604.84
+      },
+      "cardCount": 52,
+      "faceCardCount": 52,
+      "backCardCount": 0,
+      "visibleCardCount": 52,
+      "minCardWidth": 113.95,
+      "maxCardWidth": 113.95,
+      "clippedCardCount": 0,
+      "horizontalOverflowPx": 0,
+      "topControlsVisible": true,
+      "bottomControlsVisible": false,
+      "unusedVerticalPx": 2346.15625,
+      "unusedVerticalPct": 75.4,
+      "cascadeCount": 8,
+      "cascadeCards": [
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6
+      ],
+      "visibleInteractiveCount": 16,
+      "nextActionPanelCount": 1,
+      "visibleNextActionPanelCount": 0,
+      "nextActionActions": [],
+      "blockedInteractiveCount": 0,
+      "blockedInteractive": [],
+      "smallTapTargetCount": 4,
+      "crampedTapTargetCount": 1,
+      "smallTapTargets": [
+        {
+          "index": 1,
+          "text": "Switch solitaire game, currently FreeCell",
+          "tag": "button",
+          "rect": {
+            "top": 23.75,
+            "left": 49,
+            "right": 179.89,
+            "bottom": 64.25,
+            "width": 130.89,
+            "height": 40.5
+          }
+        },
+        {
+          "index": 3,
+          "text": "New Deal",
+          "tag": "button",
+          "rect": {
+            "top": 22.5,
+            "left": 869.08,
+            "right": 995,
+            "bottom": 65.5,
+            "width": 125.92,
+            "height": 43
+          }
+        },
+        {
+          "index": 20,
+          "text": "Play Today",
+          "tag": "button",
+          "rect": {
+            "top": 432,
+            "left": 1280.27,
+            "right": 1386,
+            "bottom": 464,
+            "width": 105.73,
+            "height": 32
+          }
+        },
+        {
+          "index": 21,
+          "text": "Previous month",
+          "tag": "button",
+          "rect": {
+            "top": 599,
+            "left": 1053,
+            "right": 1089,
+            "bottom": 635,
+            "width": 36,
+            "height": 36
+          }
+        }
+      ],
+      "crampedTapTargets": [
+        {
+          "index": 21,
+          "text": "Previous month",
+          "tag": "button",
+          "rect": {
+            "top": 599,
+            "left": 1053,
+            "right": 1089,
+            "bottom": 635,
+            "width": 36,
+            "height": 36
+          }
+        }
+      ],
+      "deadSpaceLevel": "n/a",
+      "nextActionExpectedControls": [],
+      "nextActionExpectationMisses": [],
+      "nextActionDisabledExpected": [],
+      "nextActionExpectedMatches": [],
+      "failureReasons": [],
+      "stability": {
+        "sampleDelayMs": 350,
+        "boardShiftPx": 0,
+        "maxCardShiftPx": 0,
+        "movedCardCount": 0,
+        "matchedCardCount": 52,
+        "beforeCardCount": 52,
+        "afterCardCount": 52,
+        "cardCountChanged": false
+      },
+      "runtimeExceptionCount": 0,
+      "consoleErrorCount": 0,
+      "logErrorCount": 0,
+      "runtimeExceptions": [],
+      "consoleErrors": [],
+      "logErrors": [],
+      "screenshotPath": "docs/analytics/mobile-viewport-audits/2026-12-25-freecell-desktop-screenshots/freecell-1440x3110.png"
+    },
+    {
+      "label": "klondike",
+      "path": "/klondike",
+      "url": "https://playklondikeonline.com/klondike",
+      "title": "Klondike Solitaire | Play Online Free — Draw 1 & Draw 3",
+      "h1": "Play Klondike Solitaire Online — Free, Draw 1 & Draw 3",
+      "viewport": {
+        "width": 1440,
+        "height": 3110,
+        "scrollWidth": 1440,
+        "scrollHeight": 9835,
+        "devicePixelRatio": 1
+      },
+      "boardFound": true,
+      "boardRect": {
+        "top": 90,
+        "left": 16,
+        "right": 1184,
+        "bottom": 686.86,
+        "width": 1168,
+        "height": 596.86
+      },
+      "cardCount": 29,
+      "faceCardCount": 7,
+      "backCardCount": 22,
+      "visibleCardCount": 29,
+      "minCardWidth": 113.95,
+      "maxCardWidth": 113.95,
+      "clippedCardCount": 0,
+      "horizontalOverflowPx": 0,
+      "topControlsVisible": true,
+      "bottomControlsVisible": false,
+      "unusedVerticalPx": 2423.140625,
+      "unusedVerticalPct": 77.9,
+      "cascadeCount": 7,
+      "cascadeCards": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "visibleInteractiveCount": 14,
+      "nextActionPanelCount": 1,
+      "visibleNextActionPanelCount": 0,
+      "nextActionActions": [],
+      "blockedInteractiveCount": 0,
+      "blockedInteractive": [],
+      "smallTapTargetCount": 1,
+      "crampedTapTargetCount": 0,
+      "smallTapTargets": [
+        {
+          "index": 4,
+          "text": "Switch solitaire game, currently Klondike",
+          "tag": "button",
+          "rect": {
+            "top": 16.25,
+            "left": 16,
+            "right": 149.94,
+            "bottom": 56.75,
+            "width": 133.94,
+            "height": 40.5
+          }
+        }
+      ],
+      "crampedTapTargets": [],
+      "deadSpaceLevel": "n/a",
+      "nextActionExpectedControls": [],
+      "nextActionExpectationMisses": [],
+      "nextActionDisabledExpected": [],
+      "nextActionExpectedMatches": [],
+      "failureReasons": [],
+      "stability": {
+        "sampleDelayMs": 350,
+        "boardShiftPx": 0,
+        "maxCardShiftPx": 0,
+        "movedCardCount": 0,
+        "matchedCardCount": 7,
+        "beforeCardCount": 29,
+        "afterCardCount": 29,
+        "cardCountChanged": false
+      },
+      "runtimeExceptionCount": 0,
+      "consoleErrorCount": 0,
+      "logErrorCount": 0,
+      "runtimeExceptions": [],
+      "consoleErrors": [],
+      "logErrors": [],
+      "screenshotPath": "docs/analytics/mobile-viewport-audits/2026-12-25-freecell-desktop-screenshots/klondike-1440x3110.png"
+    },
+    {
+      "label": "spider",
+      "path": "/spider",
+      "url": "https://playspidersolitaireonline.com/spider",
+      "title": "Spider Solitaire | Play Online Free — 1, 2 & 4 Suit",
+      "h1": "Play Spider Solitaire Online — Free, 1, 2 & 4 Suit",
+      "viewport": {
+        "width": 1440,
+        "height": 3110,
+        "scrollWidth": 1440,
+        "scrollHeight": 10165,
+        "devicePixelRatio": 1
+      },
+      "boardFound": true,
+      "boardRect": {
+        "top": 90,
+        "left": 16,
+        "right": 1184,
+        "bottom": 606.14,
+        "width": 1168,
+        "height": 516.14
+      },
+      "cardCount": 63,
+      "faceCardCount": 10,
+      "backCardCount": 53,
+      "visibleCardCount": 63,
+      "minCardWidth": 104.22,
+      "maxCardWidth": 104.22,
+      "clippedCardCount": 0,
+      "horizontalOverflowPx": 0,
+      "topControlsVisible": true,
+      "bottomControlsVisible": false,
+      "unusedVerticalPx": 2503.859375,
+      "unusedVerticalPct": 80.5,
+      "cascadeCount": 10,
+      "cascadeCards": [
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        6
+      ],
+      "visibleInteractiveCount": 18,
+      "nextActionPanelCount": 1,
+      "visibleNextActionPanelCount": 0,
+      "nextActionActions": [],
+      "blockedInteractiveCount": 0,
+      "blockedInteractive": [],
+      "smallTapTargetCount": 1,
+      "crampedTapTargetCount": 0,
+      "smallTapTargets": [
+        {
+          "index": 5,
+          "text": "Switch solitaire game, currently Spider Solitaire",
+          "tag": "button",
+          "rect": {
+            "top": 16.25,
+            "left": 16,
+            "right": 195.41,
+            "bottom": 56.75,
+            "width": 179.41,
+            "height": 40.5
+          }
+        }
+      ],
+      "crampedTapTargets": [],
+      "deadSpaceLevel": "n/a",
+      "nextActionExpectedControls": [],
+      "nextActionExpectationMisses": [],
+      "nextActionDisabledExpected": [],
+      "nextActionExpectedMatches": [],
+      "failureReasons": [],
+      "stability": {
+        "sampleDelayMs": 350,
+        "boardShiftPx": 0,
+        "maxCardShiftPx": 0,
+        "movedCardCount": 0,
+        "matchedCardCount": 8,
+        "beforeCardCount": 63,
+        "afterCardCount": 63,
+        "cardCountChanged": false
+      },
+      "runtimeExceptionCount": 0,
+      "consoleErrorCount": 0,
+      "logErrorCount": 0,
+      "runtimeExceptions": [],
+      "consoleErrors": [],
+      "logErrors": [],
+      "screenshotPath": "docs/analytics/mobile-viewport-audits/2026-12-25-freecell-desktop-screenshots/spider-1440x3110.png"
+    },
+    {
+      "label": "forty-thieves",
+      "path": "/forty-thieves",
+      "url": "https://solitairestack.com/forty-thieves",
+      "title": "Forty Thieves Solitaire | Play Online Free — 2-Deck Challenge",
+      "h1": "Forty Thieves Solitaire",
+      "viewport": {
+        "width": 1440,
+        "height": 3110,
+        "scrollWidth": 1440,
+        "scrollHeight": 9133,
+        "devicePixelRatio": 1
+      },
+      "boardFound": true,
+      "boardRect": {
+        "top": 90,
+        "left": 16,
+        "right": 1184,
+        "bottom": 526,
+        "width": 1168,
+        "height": 436
+      },
+      "cardCount": 41,
+      "faceCardCount": 40,
+      "backCardCount": 1,
+      "visibleCardCount": 41,
+      "minCardWidth": 100,
+      "maxCardWidth": 100,
+      "clippedCardCount": 0,
+      "horizontalOverflowPx": 0,
+      "topControlsVisible": true,
+      "bottomControlsVisible": false,
+      "unusedVerticalPx": 2584,
+      "unusedVerticalPct": 83.1,
+      "cascadeCount": 10,
+      "cascadeCards": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "visibleInteractiveCount": 16,
+      "nextActionPanelCount": 1,
+      "visibleNextActionPanelCount": 0,
+      "nextActionActions": [],
+      "blockedInteractiveCount": 0,
+      "blockedInteractive": [],
+      "smallTapTargetCount": 1,
+      "crampedTapTargetCount": 0,
+      "smallTapTargets": [
+        {
+          "index": 1,
+          "text": "Switch solitaire game, currently Forty Thieves",
+          "tag": "button",
+          "rect": {
+            "top": 16.25,
+            "left": 16,
+            "right": 193.52,
+            "bottom": 56.75,
+            "width": 177.52,
+            "height": 40.5
+          }
+        }
+      ],
+      "crampedTapTargets": [],
+      "deadSpaceLevel": "n/a",
+      "nextActionExpectedControls": [],
+      "nextActionExpectationMisses": [],
+      "nextActionDisabledExpected": [],
+      "nextActionExpectedMatches": [],
+      "failureReasons": [],
+      "stability": {
+        "sampleDelayMs": 350,
+        "boardShiftPx": 0,
+        "maxCardShiftPx": 0,
+        "movedCardCount": 0,
+        "matchedCardCount": 40,
+        "beforeCardCount": 41,
+        "afterCardCount": 41,
+        "cardCountChanged": false
+      },
+      "runtimeExceptionCount": 0,
+      "consoleErrorCount": 0,
+      "logErrorCount": 0,
+      "runtimeExceptions": [],
+      "consoleErrors": [],
+      "logErrors": [],
+      "screenshotPath": "docs/analytics/mobile-viewport-audits/2026-12-25-freecell-desktop-screenshots/forty-thieves-1440x3110.png"
+    },
+    {
+      "label": "yukon",
+      "path": "/yukon",
+      "url": "https://playklondikeonline.com/yukon",
+      "title": "Yukon Solitaire | Play Online Free — No Download",
+      "h1": "Yukon Solitaire",
+      "viewport": {
+        "width": 1440,
+        "height": 3110,
+        "scrollWidth": 1440,
+        "scrollHeight": 8311,
+        "devicePixelRatio": 1
+      },
+      "boardFound": true,
+      "boardRect": {
+        "top": 90,
+        "left": 16,
+        "right": 1184,
+        "bottom": 823.61,
+        "width": 1168,
+        "height": 733.61
+      },
+      "cardCount": 52,
+      "faceCardCount": 31,
+      "backCardCount": 21,
+      "visibleCardCount": 52,
+      "minCardWidth": 113.95,
+      "maxCardWidth": 113.95,
+      "clippedCardCount": 0,
+      "horizontalOverflowPx": 0,
+      "topControlsVisible": true,
+      "bottomControlsVisible": false,
+      "unusedVerticalPx": 2286.390625,
+      "unusedVerticalPct": 73.5,
+      "cascadeCount": 7,
+      "cascadeCards": [
+        1,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "visibleInteractiveCount": 36,
+      "nextActionPanelCount": 1,
+      "visibleNextActionPanelCount": 0,
+      "nextActionActions": [],
+      "blockedInteractiveCount": 0,
+      "blockedInteractive": [],
+      "smallTapTargetCount": 1,
+      "crampedTapTargetCount": 0,
+      "smallTapTargets": [
+        {
+          "index": 1,
+          "text": "Switch solitaire game, currently Yukon",
+          "tag": "button",
+          "rect": {
+            "top": 16.25,
+            "left": 16,
+            "right": 144.7,
+            "bottom": 56.75,
+            "width": 128.7,
+            "height": 40.5
+          }
+        }
+      ],
+      "crampedTapTargets": [],
+      "deadSpaceLevel": "n/a",
+      "nextActionExpectedControls": [],
+      "nextActionExpectationMisses": [],
+      "nextActionDisabledExpected": [],
+      "nextActionExpectedMatches": [],
+      "failureReasons": [],
+      "stability": {
+        "sampleDelayMs": 350,
+        "boardShiftPx": 0,
+        "maxCardShiftPx": 0,
+        "movedCardCount": 0,
+        "matchedCardCount": 31,
+        "beforeCardCount": 52,
+        "afterCardCount": 52,
+        "cardCountChanged": false
+      },
+      "runtimeExceptionCount": 0,
+      "consoleErrorCount": 0,
+      "logErrorCount": 0,
+      "runtimeExceptions": [],
+      "consoleErrors": [],
+      "logErrors": [],
+      "screenshotPath": "docs/analytics/mobile-viewport-audits/2026-12-25-freecell-desktop-screenshots/yukon-1440x3110.png"
+    }
+  ]
+}

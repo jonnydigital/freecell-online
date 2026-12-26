@@ -1,0 +1,1177 @@
+{
+  "base": "https://playspidersolitaireonline.com",
+  "pulledAt": "2026-12-26T14:06:23.999Z",
+  "widths": [
+    375,
+    390,
+    414,
+    768,
+    1440
+  ],
+  "viewports": [
+    {
+      "width": 375,
+      "height": 812
+    },
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 414,
+      "height": 896
+    },
+    {
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "width": 1440,
+      "height": 3110
+    }
+  ],
+  "routes": [
+    {
+      "label": "spider",
+      "path": "/spider"
+    }
+  ],
+  "screenshotsDir": "docs/analytics/mobile-viewport-audits/2026-12-26-spider-spoke-screenshots",
+  "markdownReportPath": "docs/analytics/mobile-viewport-audits/2026-12-26-spider-spoke.md",
+  "summary": {
+    "totalRows": 5,
+    "routeCount": 1,
+    "viewportCount": 5,
+    "failedRows": 0,
+    "passedRows": 5,
+    "deadSpaceCandidates": 3,
+    "maxHorizontalOverflowPx": 0,
+    "maxCrampedTapTargetCount": 0,
+    "maxBlockedInteractiveCount": 0,
+    "runtimeExceptionCount": 0,
+    "consoleErrorCount": 0,
+    "logErrorCount": 0,
+    "rowsWithVisibleNextActionPanel": 3,
+    "expectedNextActionRows": 3,
+    "expectedNextActionPassedRows": 3,
+    "expectedNextActionFailedRows": 0,
+    "expectedNextActionExpectedControls": 6,
+    "expectedNextActionMatchedControls": 6,
+    "expectedNextActionCoveragePct": 100,
+    "rowsMissingExpectedNextAction": 0,
+    "rowsWithDisabledExpectedNextAction": 0
+  },
+  "results": [
+    {
+      "label": "spider",
+      "path": "/spider",
+      "url": "https://playspidersolitaireonline.com/spider",
+      "title": "Spider Solitaire | Play Online Free — 1, 2 & 4 Suit",
+      "h1": "Play Spider Solitaire Online — Free, 1, 2 & 4 Suit",
+      "viewport": {
+        "width": 375,
+        "height": 812,
+        "scrollWidth": 375,
+        "scrollHeight": 12847,
+        "devicePixelRatio": 2
+      },
+      "boardFound": true,
+      "boardRect": {
+        "top": 119.5,
+        "left": 12,
+        "right": 363,
+        "bottom": 416.08,
+        "width": 351,
+        "height": 296.58
+      },
+      "cardCount": 63,
+      "faceCardCount": 10,
+      "backCardCount": 53,
+      "visibleCardCount": 63,
+      "minCardWidth": 32.09,
+      "maxCardWidth": 32.09,
+      "clippedCardCount": 0,
+      "horizontalOverflowPx": 0,
+      "topControlsVisible": true,
+      "bottomControlsVisible": true,
+      "unusedVerticalPx": 395.921875,
+      "unusedVerticalPct": 48.8,
+      "cascadeCount": 10,
+      "cascadeCards": [
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        6
+      ],
+      "visibleInteractiveCount": 21,
+      "nextActionPanelCount": 1,
+      "visibleNextActionPanelCount": 1,
+      "nextActionActions": [
+        {
+          "text": "Deal next row from stock, 5 deals remaining",
+          "action": "stock",
+          "tag": "button",
+          "disabled": false,
+          "rect": {
+            "top": 353.58,
+            "left": 28.63,
+            "right": 183.5,
+            "bottom": 397.58,
+            "width": 154.88,
+            "height": 44
+          }
+        },
+        {
+          "text": "Open Tips",
+          "action": "tips",
+          "tag": "a",
+          "disabled": false,
+          "rect": {
+            "top": 353.58,
+            "left": 191.5,
+            "right": 346.38,
+            "bottom": 397.58,
+            "width": 154.88,
+            "height": 44
+          }
+        }
+      ],
+      "blockedInteractiveCount": 0,
+      "blockedInteractive": [],
+      "smallTapTargetCount": 14,
+      "crampedTapTargetCount": 0,
+      "smallTapTargets": [
+        {
+          "index": 1,
+          "text": "Switch solitaire game, currently Spider Solitaire",
+          "tag": "button",
+          "rect": {
+            "top": 11,
+            "left": 10,
+            "right": 189.41,
+            "bottom": 51.5,
+            "width": 179.41,
+            "height": 40.5
+          }
+        },
+        {
+          "index": 2,
+          "text": "One suit",
+          "tag": "button",
+          "rect": {
+            "top": 62.5,
+            "left": 10,
+            "right": 124.33,
+            "bottom": 98.5,
+            "width": 114.33,
+            "height": 36
+          }
+        },
+        {
+          "index": 3,
+          "text": "Two suits",
+          "tag": "button",
+          "rect": {
+            "top": 62.5,
+            "left": 130.33,
+            "right": 244.67,
+            "bottom": 98.5,
+            "width": 114.34,
+            "height": 36
+          }
+        },
+        {
+          "index": 4,
+          "text": "Four suits",
+          "tag": "button",
+          "rect": {
+            "top": 62.5,
+            "left": 250.67,
+            "right": 365,
+            "bottom": 98.5,
+            "width": 114.33,
+            "height": 36
+          }
+        },
+        {
+          "index": 13,
+          "text": "10 of spades",
+          "tag": "div",
+          "rect": {
+            "top": 210.2,
+            "left": 18.59,
+            "right": 50.69,
+            "bottom": 255.14,
+            "width": 32.09,
+            "height": 44.94
+          }
+        },
+        {
+          "index": 14,
+          "text": "J of spades",
+          "tag": "div",
+          "rect": {
+            "top": 210.2,
+            "left": 52.56,
+            "right": 84.66,
+            "bottom": 255.14,
+            "width": 32.09,
+            "height": 44.94
+          }
+        },
+        {
+          "index": 15,
+          "text": "9 of spades",
+          "tag": "div",
+          "rect": {
+            "top": 210.2,
+            "left": 86.53,
+            "right": 118.63,
+            "bottom": 255.14,
+            "width": 32.09,
+            "height": 44.94
+          }
+        },
+        {
+          "index": 16,
+          "text": "8 of spades",
+          "tag": "div",
+          "rect": {
+            "top": 210.2,
+            "left": 120.5,
+            "right": 152.59,
+            "bottom": 255.14,
+            "width": 32.09,
+            "height": 44.94
+          }
+        },
+        {
+          "index": 17,
+          "text": "A of spades",
+          "tag": "div",
+          "rect": {
+            "top": 204.42,
+            "left": 154.47,
+            "right": 186.56,
+            "bottom": 249.36,
+            "width": 32.09,
+            "height": 44.94
+          }
+        },
+        {
+          "index": 18,
+          "text": "2 of spades",
+          "tag": "div",
+          "rect": {
+            "top": 204.42,
+            "left": 188.44,
+            "right": 220.53,
+            "bottom": 249.36,
+            "width": 32.09,
+            "height": 44.94
+          }
+        },
+        {
+          "index": 19,
+          "text": "Q of spades",
+          "tag": "div",
+          "rect": {
+            "top": 204.42,
+            "left": 222.41,
+            "right": 254.5,
+            "bottom": 249.36,
+            "width": 32.09,
+            "height": 44.94
+          }
+        },
+        {
+          "index": 20,
+          "text": "4 of spades",
+          "tag": "div",
+          "rect": {
+            "top": 204.42,
+            "left": 256.38,
+            "right": 288.47,
+            "bottom": 249.36,
+            "width": 32.09,
+            "height": 44.94
+          }
+        },
+        {
+          "index": 21,
+          "text": "5 of spades",
+          "tag": "div",
+          "rect": {
+            "top": 204.42,
+            "left": 290.34,
+            "right": 322.44,
+            "bottom": 249.36,
+            "width": 32.09,
+            "height": 44.94
+          }
+        },
+        {
+          "index": 22,
+          "text": "3 of spades",
+          "tag": "div",
+          "rect": {
+            "top": 204.42,
+            "left": 324.31,
+            "right": 356.41,
+            "bottom": 249.36,
+            "width": 32.09,
+            "height": 44.94
+          }
+        }
+      ],
+      "crampedTapTargets": [],
+      "deadSpaceLevel": "review",
+      "nextActionExpectedControls": [
+        "stock action",
+        "tips"
+      ],
+      "nextActionExpectationMisses": [],
+      "nextActionDisabledExpected": [],
+      "nextActionExpectedMatches": [
+        {
+          "label": "stock action",
+          "action": "stock",
+          "text": "Deal next row from stock, 5 deals remaining"
+        },
+        {
+          "label": "tips",
+          "action": "tips",
+          "text": "Open Tips"
+        }
+      ],
+      "failureReasons": [],
+      "stability": {
+        "sampleDelayMs": 350,
+        "boardShiftPx": 0,
+        "maxCardShiftPx": 0,
+        "movedCardCount": 0,
+        "matchedCardCount": 10,
+        "beforeCardCount": 63,
+        "afterCardCount": 63,
+        "cardCountChanged": false
+      },
+      "runtimeExceptionCount": 0,
+      "consoleErrorCount": 0,
+      "logErrorCount": 0,
+      "runtimeExceptions": [],
+      "consoleErrors": [],
+      "logErrors": [],
+      "screenshotPath": "docs/analytics/mobile-viewport-audits/2026-12-26-spider-spoke-screenshots/spider-375x812.png"
+    },
+    {
+      "label": "spider",
+      "path": "/spider",
+      "url": "https://playspidersolitaireonline.com/spider",
+      "title": "Spider Solitaire | Play Online Free — 1, 2 & 4 Suit",
+      "h1": "Play Spider Solitaire Online — Free, 1, 2 & 4 Suit",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "scrollWidth": 390,
+        "scrollHeight": 12548,
+        "devicePixelRatio": 2
+      },
+      "boardFound": true,
+      "boardRect": {
+        "top": 119.5,
+        "left": 12,
+        "right": 378,
+        "bottom": 423.91,
+        "width": 366,
+        "height": 304.41
+      },
+      "cardCount": 63,
+      "faceCardCount": 10,
+      "backCardCount": 53,
+      "visibleCardCount": 63,
+      "minCardWidth": 33.59,
+      "maxCardWidth": 33.59,
+      "clippedCardCount": 0,
+      "horizontalOverflowPx": 0,
+      "topControlsVisible": true,
+      "bottomControlsVisible": true,
+      "unusedVerticalPx": 420.09375,
+      "unusedVerticalPct": 49.8,
+      "cascadeCount": 10,
+      "cascadeCards": [
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        6
+      ],
+      "visibleInteractiveCount": 21,
+      "nextActionPanelCount": 1,
+      "visibleNextActionPanelCount": 1,
+      "nextActionActions": [
+        {
+          "text": "Deal next row from stock, 5 deals remaining",
+          "action": "stock",
+          "tag": "button",
+          "disabled": false,
+          "rect": {
+            "top": 361.11,
+            "left": 28.84,
+            "right": 191,
+            "bottom": 405.11,
+            "width": 162.16,
+            "height": 44
+          }
+        },
+        {
+          "text": "Open Tips",
+          "action": "tips",
+          "tag": "a",
+          "disabled": false,
+          "rect": {
+            "top": 361.11,
+            "left": 199,
+            "right": 361.16,
+            "bottom": 405.11,
+            "width": 162.16,
+            "height": 44
+          }
+        }
+      ],
+      "blockedInteractiveCount": 0,
+      "blockedInteractive": [],
+      "smallTapTargetCount": 14,
+      "crampedTapTargetCount": 0,
+      "smallTapTargets": [
+        {
+          "index": 1,
+          "text": "Switch solitaire game, currently Spider Solitaire",
+          "tag": "button",
+          "rect": {
+            "top": 11,
+            "left": 10,
+            "right": 189.41,
+            "bottom": 51.5,
+            "width": 179.41,
+            "height": 40.5
+          }
+        },
+        {
+          "index": 2,
+          "text": "One suit",
+          "tag": "button",
+          "rect": {
+            "top": 62.5,
+            "left": 10,
+            "right": 129.33,
+            "bottom": 98.5,
+            "width": 119.33,
+            "height": 36
+          }
+        },
+        {
+          "index": 3,
+          "text": "Two suits",
+          "tag": "button",
+          "rect": {
+            "top": 62.5,
+            "left": 135.33,
+            "right": 254.67,
+            "bottom": 98.5,
+            "width": 119.34,
+            "height": 36
+          }
+        },
+        {
+          "index": 4,
+          "text": "Four suits",
+          "tag": "button",
+          "rect": {
+            "top": 62.5,
+            "left": 260.67,
+            "right": 380,
+            "bottom": 98.5,
+            "width": 119.33,
+            "height": 36
+          }
+        },
+        {
+          "index": 13,
+          "text": "J of spades",
+          "tag": "div",
+          "rect": {
+            "top": 214.32,
+            "left": 18.31,
+            "right": 51.91,
+            "bottom": 261.35,
+            "width": 33.59,
+            "height": 47.03
+          }
+        },
+        {
+          "index": 14,
+          "text": "8 of spades",
+          "tag": "div",
+          "rect": {
+            "top": 214.32,
+            "left": 53.84,
+            "right": 87.44,
+            "bottom": 261.35,
+            "width": 33.59,
+            "height": 47.03
+          }
+        },
+        {
+          "index": 15,
+          "text": "7 of spades",
+          "tag": "div",
+          "rect": {
+            "top": 214.32,
+            "left": 89.38,
+            "right": 122.97,
+            "bottom": 261.35,
+            "width": 33.59,
+            "height": 47.03
+          }
+        },
+        {
+          "index": 16,
+          "text": "5 of spades",
+          "tag": "div",
+          "rect": {
+            "top": 214.32,
+            "left": 124.91,
+            "right": 158.5,
+            "bottom": 261.35,
+            "width": 33.59,
+            "height": 47.03
+          }
+        },
+        {
+          "index": 17,
+          "text": "5 of spades",
+          "tag": "div",
+          "rect": {
+            "top": 208.27,
+            "left": 160.44,
+            "right": 194.03,
+            "bottom": 255.3,
+            "width": 33.59,
+            "height": 47.03
+          }
+        },
+        {
+          "index": 18,
+          "text": "K of spades",
+          "tag": "div",
+          "rect": {
+            "top": 208.27,
+            "left": 195.97,
+            "right": 229.56,
+            "bottom": 255.3,
+            "width": 33.59,
+            "height": 47.03
+          }
+        },
+        {
+          "index": 19,
+          "text": "A of spades",
+          "tag": "div",
+          "rect": {
+            "top": 208.27,
+            "left": 231.5,
+            "right": 265.09,
+            "bottom": 255.3,
+            "width": 33.59,
+            "height": 47.03
+          }
+        },
+        {
+          "index": 20,
+          "text": "4 of spades",
+          "tag": "div",
+          "rect": {
+            "top": 208.27,
+            "left": 267.03,
+            "right": 300.63,
+            "bottom": 255.3,
+            "width": 33.59,
+            "height": 47.03
+          }
+        },
+        {
+          "index": 21,
+          "text": "A of spades",
+          "tag": "div",
+          "rect": {
+            "top": 208.27,
+            "left": 302.56,
+            "right": 336.16,
+            "bottom": 255.3,
+            "width": 33.59,
+            "height": 47.03
+          }
+        },
+        {
+          "index": 22,
+          "text": "K of spades",
+          "tag": "div",
+          "rect": {
+            "top": 208.27,
+            "left": 338.09,
+            "right": 371.69,
+            "bottom": 255.3,
+            "width": 33.59,
+            "height": 47.03
+          }
+        }
+      ],
+      "crampedTapTargets": [],
+      "deadSpaceLevel": "review",
+      "nextActionExpectedControls": [
+        "stock action",
+        "tips"
+      ],
+      "nextActionExpectationMisses": [],
+      "nextActionDisabledExpected": [],
+      "nextActionExpectedMatches": [
+        {
+          "label": "stock action",
+          "action": "stock",
+          "text": "Deal next row from stock, 5 deals remaining"
+        },
+        {
+          "label": "tips",
+          "action": "tips",
+          "text": "Open Tips"
+        }
+      ],
+      "failureReasons": [],
+      "stability": {
+        "sampleDelayMs": 350,
+        "boardShiftPx": 0,
+        "maxCardShiftPx": 0,
+        "movedCardCount": 0,
+        "matchedCardCount": 9,
+        "beforeCardCount": 63,
+        "afterCardCount": 63,
+        "cardCountChanged": false
+      },
+      "runtimeExceptionCount": 0,
+      "consoleErrorCount": 0,
+      "logErrorCount": 0,
+      "runtimeExceptions": [],
+      "consoleErrors": [],
+      "logErrors": [],
+      "screenshotPath": "docs/analytics/mobile-viewport-audits/2026-12-26-spider-spoke-screenshots/spider-390x844.png"
+    },
+    {
+      "label": "spider",
+      "path": "/spider",
+      "url": "https://playspidersolitaireonline.com/spider",
+      "title": "Spider Solitaire | Play Online Free — 1, 2 & 4 Suit",
+      "h1": "Play Spider Solitaire Online — Free, 1, 2 & 4 Suit",
+      "viewport": {
+        "width": 414,
+        "height": 896,
+        "scrollWidth": 414,
+        "scrollHeight": 11950,
+        "devicePixelRatio": 2
+      },
+      "boardFound": true,
+      "boardRect": {
+        "top": 119.5,
+        "left": 12,
+        "right": 402,
+        "bottom": 436.42,
+        "width": 390,
+        "height": 316.92
+      },
+      "cardCount": 63,
+      "faceCardCount": 10,
+      "backCardCount": 53,
+      "visibleCardCount": 63,
+      "minCardWidth": 36,
+      "maxCardWidth": 36,
+      "clippedCardCount": 0,
+      "horizontalOverflowPx": 0,
+      "topControlsVisible": true,
+      "bottomControlsVisible": true,
+      "unusedVerticalPx": 459.578125,
+      "unusedVerticalPct": 51.3,
+      "cascadeCount": 10,
+      "cascadeCards": [
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        6
+      ],
+      "visibleInteractiveCount": 21,
+      "nextActionPanelCount": 1,
+      "visibleNextActionPanelCount": 1,
+      "nextActionActions": [
+        {
+          "text": "Deal next row from stock, 5 deals remaining",
+          "action": "stock",
+          "tag": "button",
+          "disabled": false,
+          "rect": {
+            "top": 373.16,
+            "left": 29.2,
+            "right": 203,
+            "bottom": 417.16,
+            "width": 173.8,
+            "height": 44
+          }
+        },
+        {
+          "text": "Open Tips",
+          "action": "tips",
+          "tag": "a",
+          "disabled": false,
+          "rect": {
+            "top": 373.16,
+            "left": 211,
+            "right": 384.8,
+            "bottom": 417.16,
+            "width": 173.8,
+            "height": 44
+          }
+        }
+      ],
+      "blockedInteractiveCount": 0,
+      "blockedInteractive": [],
+      "smallTapTargetCount": 14,
+      "crampedTapTargetCount": 0,
+      "smallTapTargets": [
+        {
+          "index": 1,
+          "text": "Switch solitaire game, currently Spider Solitaire",
+          "tag": "button",
+          "rect": {
+            "top": 11,
+            "left": 10,
+            "right": 189.41,
+            "bottom": 51.5,
+            "width": 179.41,
+            "height": 40.5
+          }
+        },
+        {
+          "index": 2,
+          "text": "One suit",
+          "tag": "button",
+          "rect": {
+            "top": 62.5,
+            "left": 10,
+            "right": 137.33,
+            "bottom": 98.5,
+            "width": 127.33,
+            "height": 36
+          }
+        },
+        {
+          "index": 3,
+          "text": "Two suits",
+          "tag": "button",
+          "rect": {
+            "top": 62.5,
+            "left": 143.33,
+            "right": 270.67,
+            "bottom": 98.5,
+            "width": 127.34,
+            "height": 36
+          }
+        },
+        {
+          "index": 4,
+          "text": "Four suits",
+          "tag": "button",
+          "rect": {
+            "top": 62.5,
+            "left": 276.67,
+            "right": 404,
+            "bottom": 98.5,
+            "width": 127.33,
+            "height": 36
+          }
+        },
+        {
+          "index": 13,
+          "text": "10 of spades",
+          "tag": "div",
+          "rect": {
+            "top": 220.9,
+            "left": 17.72,
+            "right": 53.72,
+            "bottom": 271.29,
+            "width": 36,
+            "height": 50.39
+          }
+        },
+        {
+          "index": 14,
+          "text": "3 of spades",
+          "tag": "div",
+          "rect": {
+            "top": 220.9,
+            "left": 55.78,
+            "right": 91.78,
+            "bottom": 271.29,
+            "width": 36,
+            "height": 50.39
+          }
+        },
+        {
+          "index": 15,
+          "text": "A of spades",
+          "tag": "div",
+          "rect": {
+            "top": 220.9,
+            "left": 93.84,
+            "right": 129.84,
+            "bottom": 271.29,
+            "width": 36,
+            "height": 50.39
+          }
+        },
+        {
+          "index": 16,
+          "text": "6 of spades",
+          "tag": "div",
+          "rect": {
+            "top": 220.9,
+            "left": 131.91,
+            "right": 167.91,
+            "bottom": 271.29,
+            "width": 36,
+            "height": 50.39
+          }
+        },
+        {
+          "index": 17,
+          "text": "A of spades",
+          "tag": "div",
+          "rect": {
+            "top": 214.42,
+            "left": 169.97,
+            "right": 205.97,
+            "bottom": 264.81,
+            "width": 36,
+            "height": 50.39
+          }
+        },
+        {
+          "index": 18,
+          "text": "2 of spades",
+          "tag": "div",
+          "rect": {
+            "top": 214.42,
+            "left": 208.03,
+            "right": 244.03,
+            "bottom": 264.81,
+            "width": 36,
+            "height": 50.39
+          }
+        },
+        {
+          "index": 19,
+          "text": "5 of spades",
+          "tag": "div",
+          "rect": {
+            "top": 214.42,
+            "left": 246.09,
+            "right": 282.09,
+            "bottom": 264.81,
+            "width": 36,
+            "height": 50.39
+          }
+        },
+        {
+          "index": 20,
+          "text": "A of spades",
+          "tag": "div",
+          "rect": {
+            "top": 214.42,
+            "left": 284.16,
+            "right": 320.16,
+            "bottom": 264.81,
+            "width": 36,
+            "height": 50.39
+          }
+        },
+        {
+          "index": 21,
+          "text": "7 of spades",
+          "tag": "div",
+          "rect": {
+            "top": 214.42,
+            "left": 322.22,
+            "right": 358.22,
+            "bottom": 264.81,
+            "width": 36,
+            "height": 50.39
+          }
+        },
+        {
+          "index": 22,
+          "text": "Q of spades",
+          "tag": "div",
+          "rect": {
+            "top": 214.42,
+            "left": 360.28,
+            "right": 396.28,
+            "bottom": 264.81,
+            "width": 36,
+            "height": 50.39
+          }
+        }
+      ],
+      "crampedTapTargets": [],
+      "deadSpaceLevel": "review",
+      "nextActionExpectedControls": [
+        "stock action",
+        "tips"
+      ],
+      "nextActionExpectationMisses": [],
+      "nextActionDisabledExpected": [],
+      "nextActionExpectedMatches": [
+        {
+          "label": "stock action",
+          "action": "stock",
+          "text": "Deal next row from stock, 5 deals remaining"
+        },
+        {
+          "label": "tips",
+          "action": "tips",
+          "text": "Open Tips"
+        }
+      ],
+      "failureReasons": [],
+      "stability": {
+        "sampleDelayMs": 350,
+        "boardShiftPx": 0,
+        "maxCardShiftPx": 0,
+        "movedCardCount": 0,
+        "matchedCardCount": 9,
+        "beforeCardCount": 63,
+        "afterCardCount": 63,
+        "cardCountChanged": false
+      },
+      "runtimeExceptionCount": 0,
+      "consoleErrorCount": 0,
+      "logErrorCount": 0,
+      "runtimeExceptions": [],
+      "consoleErrors": [],
+      "logErrors": [],
+      "screenshotPath": "docs/analytics/mobile-viewport-audits/2026-12-26-spider-spoke-screenshots/spider-414x896.png"
+    },
+    {
+      "label": "spider",
+      "path": "/spider",
+      "url": "https://playspidersolitaireonline.com/spider",
+      "title": "Spider Solitaire | Play Online Free — 1, 2 & 4 Suit",
+      "h1": "Play Spider Solitaire Online — Free, 1, 2 & 4 Suit",
+      "viewport": {
+        "width": 768,
+        "height": 1024,
+        "scrollWidth": 768,
+        "scrollHeight": 8171,
+        "devicePixelRatio": 1
+      },
+      "boardFound": true,
+      "boardRect": {
+        "top": 142,
+        "left": 16,
+        "right": 752,
+        "bottom": 491.59,
+        "width": 736,
+        "height": 349.59
+      },
+      "cardCount": 63,
+      "faceCardCount": 10,
+      "backCardCount": 53,
+      "visibleCardCount": 63,
+      "minCardWidth": 61.28,
+      "maxCardWidth": 61.28,
+      "clippedCardCount": 0,
+      "horizontalOverflowPx": 0,
+      "topControlsVisible": true,
+      "bottomControlsVisible": false,
+      "unusedVerticalPx": 532.40625,
+      "unusedVerticalPct": 52,
+      "cascadeCount": 10,
+      "cascadeCards": [
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        6
+      ],
+      "visibleInteractiveCount": 18,
+      "nextActionPanelCount": 1,
+      "visibleNextActionPanelCount": 0,
+      "nextActionActions": [],
+      "blockedInteractiveCount": 0,
+      "blockedInteractive": [],
+      "smallTapTargetCount": 1,
+      "crampedTapTargetCount": 0,
+      "smallTapTargets": [
+        {
+          "index": 5,
+          "text": "Switch solitaire game, currently Spider Solitaire",
+          "tag": "button",
+          "rect": {
+            "top": 16.25,
+            "left": 16,
+            "right": 195.41,
+            "bottom": 56.75,
+            "width": 179.41,
+            "height": 40.5
+          }
+        }
+      ],
+      "crampedTapTargets": [],
+      "deadSpaceLevel": "n/a",
+      "nextActionExpectedControls": [],
+      "nextActionExpectationMisses": [],
+      "nextActionDisabledExpected": [],
+      "nextActionExpectedMatches": [],
+      "failureReasons": [],
+      "stability": {
+        "sampleDelayMs": 350,
+        "boardShiftPx": 0,
+        "maxCardShiftPx": 0,
+        "movedCardCount": 0,
+        "matchedCardCount": 9,
+        "beforeCardCount": 63,
+        "afterCardCount": 63,
+        "cardCountChanged": false
+      },
+      "runtimeExceptionCount": 0,
+      "consoleErrorCount": 0,
+      "logErrorCount": 0,
+      "runtimeExceptions": [],
+      "consoleErrors": [],
+      "logErrors": [],
+      "screenshotPath": "docs/analytics/mobile-viewport-audits/2026-12-26-spider-spoke-screenshots/spider-768x1024.png"
+    },
+    {
+      "label": "spider",
+      "path": "/spider",
+      "url": "https://playspidersolitaireonline.com/spider",
+      "title": "Spider Solitaire | Play Online Free — 1, 2 & 4 Suit",
+      "h1": "Play Spider Solitaire Online — Free, 1, 2 & 4 Suit",
+      "viewport": {
+        "width": 1440,
+        "height": 3110,
+        "scrollWidth": 1440,
+        "scrollHeight": 10165,
+        "devicePixelRatio": 1
+      },
+      "boardFound": true,
+      "boardRect": {
+        "top": 90,
+        "left": 16,
+        "right": 1184,
+        "bottom": 606.14,
+        "width": 1168,
+        "height": 516.14
+      },
+      "cardCount": 63,
+      "faceCardCount": 10,
+      "backCardCount": 53,
+      "visibleCardCount": 63,
+      "minCardWidth": 104.22,
+      "maxCardWidth": 104.22,
+      "clippedCardCount": 0,
+      "horizontalOverflowPx": 0,
+      "topControlsVisible": true,
+      "bottomControlsVisible": false,
+      "unusedVerticalPx": 2503.859375,
+      "unusedVerticalPct": 80.5,
+      "cascadeCount": 10,
+      "cascadeCards": [
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        6
+      ],
+      "visibleInteractiveCount": 18,
+      "nextActionPanelCount": 1,
+      "visibleNextActionPanelCount": 0,
+      "nextActionActions": [],
+      "blockedInteractiveCount": 0,
+      "blockedInteractive": [],
+      "smallTapTargetCount": 1,
+      "crampedTapTargetCount": 0,
+      "smallTapTargets": [
+        {
+          "index": 5,
+          "text": "Switch solitaire game, currently Spider Solitaire",
+          "tag": "button",
+          "rect": {
+            "top": 16.25,
+            "left": 16,
+            "right": 195.41,
+            "bottom": 56.75,
+            "width": 179.41,
+            "height": 40.5
+          }
+        }
+      ],
+      "crampedTapTargets": [],
+      "deadSpaceLevel": "n/a",
+      "nextActionExpectedControls": [],
+      "nextActionExpectationMisses": [],
+      "nextActionDisabledExpected": [],
+      "nextActionExpectedMatches": [],
+      "failureReasons": [],
+      "stability": {
+        "sampleDelayMs": 350,
+        "boardShiftPx": 0,
+        "maxCardShiftPx": 0,
+        "movedCardCount": 0,
+        "matchedCardCount": 9,
+        "beforeCardCount": 63,
+        "afterCardCount": 63,
+        "cardCountChanged": false
+      },
+      "runtimeExceptionCount": 0,
+      "consoleErrorCount": 0,
+      "logErrorCount": 0,
+      "runtimeExceptions": [],
+      "consoleErrors": [],
+      "logErrors": [],
+      "screenshotPath": "docs/analytics/mobile-viewport-audits/2026-12-26-spider-spoke-screenshots/spider-1440x3110.png"
+    }
+  ]
+}

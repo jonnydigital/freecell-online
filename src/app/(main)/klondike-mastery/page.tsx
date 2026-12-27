@@ -562,7 +562,14 @@ export default function KlondikeMasteryPage() {
               cards, the stock is either exhausted or predictable, and the
               game is effectively a sequencing puzzle: in what order do
               we send the remaining cards to the foundations so that no
-              column blocks another?
+              column blocks another? Our dedicated{" "}
+              <Link
+                href="/klondike-endgame-strategy"
+                className="text-[#D4AF37]/85 hover:text-[#D4AF37] hover:underline"
+              >
+                Klondike endgame strategy guide
+              </Link>{" "}
+              works through these finishing sequences step by step.
             </p>
             <p>
               Foundation ordering is the skill. A naive endgame sends

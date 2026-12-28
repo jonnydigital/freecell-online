@@ -603,7 +603,11 @@ export default function SpiderSuitStrategyPage() {
               </li>
               <li>
                 <strong className="text-white">Ignoring suit on the very first move.</strong>{" "}
-                The opening of a 4-suit hand often has an obvious
+                The{" "}
+                <Link href="/spider-opening-strategy" className="text-[#D4AF37] hover:underline">
+                  opening
+                </Link>{" "}
+                of a 4-suit hand often has an obvious
                 same-suit pair ready to connect. Missing it because you
                 are executing a 1-suit habit sequence costs a full
                 strategic tempo.

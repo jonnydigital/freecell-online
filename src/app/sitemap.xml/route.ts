@@ -117,6 +117,13 @@ const contentPages = [
   { path: '/spider-column-tactics', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/spider-winnability', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/spider-variants', changeFrequency: 'monthly', priority: 0.7 },
+  // Spider spoke long-form pillars (parity with FreeCell cluster; live + indexable, were absent from sitemap)
+  { path: '/spider-opening-strategy', changeFrequency: 'monthly', priority: 0.7 },
+  { path: '/spider-endgame-strategy', changeFrequency: 'monthly', priority: 0.7 },
+  { path: '/spider-for-beginners', changeFrequency: 'monthly', priority: 0.7 },
+  { path: '/spider-for-seniors', changeFrequency: 'monthly', priority: 0.7 },
+  { path: '/spider-mistakes-to-avoid', changeFrequency: 'monthly', priority: 0.7 },
+  { path: '/spider-cheat-sheet', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/freecell-hints-explained', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/freecell-video-tutorial', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/freecell-world-records', changeFrequency: 'monthly', priority: 0.7 },

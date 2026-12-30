@@ -608,9 +608,9 @@ export default function SpiderEndgameStrategyPage() {
             />
             <ContentLinkCard
               variant="dark"
-              href="/spider-opening-strategy"
-              title="Spider Opening Strategy"
-              description="How the first ten moves shape the rest of the hand."
+              href="/spider-suit-strategy"
+              title="Spider Suit Strategy"
+              description="When to commit to a suit and how suit-completion discipline carries into the endgame in 1, 2, and 4-suit Spider."
             />
             <ContentLinkCard
               variant="dark"

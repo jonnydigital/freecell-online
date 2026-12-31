@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import Link from "@/components/NetworkLink";
 import type { Metadata } from "next";
 import { absoluteUrl, siteConfig } from "@/lib/siteConfig";
 import { canonicalUrlFor, isOwnedBy } from "@/lib/routeOwnership";
@@ -164,7 +165,7 @@ export default function KlondikeProbabilityPage() {
               solvability. Their finding, across a large sample of
               random deals with full observation of face-down cards,
               was a solvability rate of roughly 82 percent for the
-              draw-one variant. The &quot;lower bound&quot; framing
+              draw-one <Link href="/klondike-variants">variant</Link>. The &quot;lower bound&quot; framing
               matters: the true solvability could be higher, because
               Monte Carlo samples do not exhaustively explore every
               branch. What the paper established is that at least 82

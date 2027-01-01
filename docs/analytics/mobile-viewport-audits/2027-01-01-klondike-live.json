@@ -1,0 +1,671 @@
+{
+  "base": "https://playklondikeonline.com",
+  "pulledAt": "2027-01-01T18:00:13.950Z",
+  "widths": [
+    375,
+    414,
+    768,
+    1440
+  ],
+  "viewports": [
+    {
+      "width": 375,
+      "height": 812
+    },
+    {
+      "width": 414,
+      "height": 896
+    },
+    {
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "width": 1440,
+      "height": 3110
+    }
+  ],
+  "routes": [
+    {
+      "label": "klondike",
+      "path": "/klondike"
+    }
+  ],
+  "screenshotsDir": "docs/analytics/mobile-viewport-audits/2027-01-01-klondike-live-screenshots",
+  "markdownReportPath": "docs/analytics/mobile-viewport-audits/2027-01-01-klondike-live.md",
+  "summary": {
+    "totalRows": 4,
+    "routeCount": 1,
+    "viewportCount": 4,
+    "failedRows": 0,
+    "passedRows": 4,
+    "deadSpaceCandidates": 1,
+    "maxHorizontalOverflowPx": 0,
+    "maxCrampedTapTargetCount": 0,
+    "maxBlockedInteractiveCount": 0,
+    "runtimeExceptionCount": 0,
+    "consoleErrorCount": 0,
+    "logErrorCount": 0,
+    "rowsWithVisibleNextActionPanel": 2,
+    "expectedNextActionRows": 2,
+    "expectedNextActionPassedRows": 2,
+    "expectedNextActionFailedRows": 0,
+    "expectedNextActionExpectedControls": 4,
+    "expectedNextActionMatchedControls": 4,
+    "expectedNextActionCoveragePct": 100,
+    "rowsMissingExpectedNextAction": 0,
+    "rowsWithDisabledExpectedNextAction": 0
+  },
+  "results": [
+    {
+      "label": "klondike",
+      "path": "/klondike",
+      "url": "https://playklondikeonline.com/klondike",
+      "title": "Klondike Solitaire | Play Online Free — Draw 1 & Draw 3",
+      "h1": "Play Klondike Solitaire Online — Free, Draw 1 & Draw 3",
+      "viewport": {
+        "width": 375,
+        "height": 812,
+        "scrollWidth": 375,
+        "scrollHeight": 12211,
+        "devicePixelRatio": 2
+      },
+      "boardFound": true,
+      "boardRect": {
+        "top": 119.5,
+        "left": 12,
+        "right": 363,
+        "bottom": 464.42,
+        "width": 351,
+        "height": 344.92
+      },
+      "cardCount": 29,
+      "faceCardCount": 7,
+      "backCardCount": 22,
+      "visibleCardCount": 29,
+      "minCardWidth": 39.25,
+      "maxCardWidth": 39.25,
+      "clippedCardCount": 0,
+      "horizontalOverflowPx": 0,
+      "topControlsVisible": true,
+      "bottomControlsVisible": true,
+      "unusedVerticalPx": 347.578125,
+      "unusedVerticalPct": 42.8,
+      "cascadeCount": 7,
+      "cascadeCards": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "visibleInteractiveCount": 17,
+      "nextActionPanelCount": 1,
+      "visibleNextActionPanelCount": 1,
+      "nextActionActions": [
+        {
+          "text": "Draw from stock, 24 cards remaining",
+          "action": "stock",
+          "tag": "button",
+          "disabled": false,
+          "rect": {
+            "top": 401.92,
+            "left": 28.63,
+            "right": 183.5,
+            "bottom": 445.92,
+            "width": 154.88,
+            "height": 44
+          }
+        },
+        {
+          "text": "Open Strategy",
+          "action": "strategy",
+          "tag": "a",
+          "disabled": false,
+          "rect": {
+            "top": 401.92,
+            "left": 191.5,
+            "right": 346.38,
+            "bottom": 445.92,
+            "width": 154.88,
+            "height": 44
+          }
+        }
+      ],
+      "blockedInteractiveCount": 0,
+      "blockedInteractive": [],
+      "smallTapTargetCount": 11,
+      "crampedTapTargetCount": 0,
+      "smallTapTargets": [
+        {
+          "index": 1,
+          "text": "Switch solitaire game, currently Klondike",
+          "tag": "button",
+          "rect": {
+            "top": 11,
+            "left": 10,
+            "right": 143.94,
+            "bottom": 51.5,
+            "width": 133.94,
+            "height": 40.5
+          }
+        },
+        {
+          "index": 2,
+          "text": "Draw 1",
+          "tag": "button",
+          "rect": {
+            "top": 62.5,
+            "left": 10,
+            "right": 184.5,
+            "bottom": 98.5,
+            "width": 174.5,
+            "height": 36
+          }
+        },
+        {
+          "index": 3,
+          "text": "Draw 3",
+          "tag": "button",
+          "rect": {
+            "top": 62.5,
+            "left": 190.5,
+            "right": 365,
+            "bottom": 98.5,
+            "width": 174.5,
+            "height": 36
+          }
+        },
+        {
+          "index": 10,
+          "text": "Draw from stock, 24 cards remaining",
+          "tag": "button",
+          "rect": {
+            "top": 127,
+            "left": 17.63,
+            "right": 56.88,
+            "bottom": 181.94,
+            "width": 39.25,
+            "height": 54.94
+          }
+        },
+        {
+          "index": 11,
+          "text": "J of diamonds",
+          "tag": "div",
+          "rect": {
+            "top": 192.44,
+            "left": 41.13,
+            "right": 80.38,
+            "bottom": 247.38,
+            "width": 39.25,
+            "height": 54.94
+          }
+        },
+        {
+          "index": 12,
+          "text": "7 of clubs",
+          "tag": "div",
+          "rect": {
+            "top": 199.97,
+            "left": 83.38,
+            "right": 122.63,
+            "bottom": 254.91,
+            "width": 39.25,
+            "height": 54.94
+          }
+        },
+        {
+          "index": 13,
+          "text": "3 of clubs",
+          "tag": "div",
+          "rect": {
+            "top": 207.51,
+            "left": 125.63,
+            "right": 164.88,
+            "bottom": 262.45,
+            "width": 39.25,
+            "height": 54.94
+          }
+        },
+        {
+          "index": 14,
+          "text": "A of diamonds",
+          "tag": "div",
+          "rect": {
+            "top": 215.05,
+            "left": 167.88,
+            "right": 207.13,
+            "bottom": 269.98,
+            "width": 39.25,
+            "height": 54.94
+          }
+        },
+        {
+          "index": 15,
+          "text": "10 of clubs",
+          "tag": "div",
+          "rect": {
+            "top": 222.58,
+            "left": 210.13,
+            "right": 249.38,
+            "bottom": 277.52,
+            "width": 39.25,
+            "height": 54.94
+          }
+        },
+        {
+          "index": 16,
+          "text": "7 of hearts",
+          "tag": "div",
+          "rect": {
+            "top": 230.12,
+            "left": 252.38,
+            "right": 291.63,
+            "bottom": 285.05,
+            "width": 39.25,
+            "height": 54.94
+          }
+        },
+        {
+          "index": 17,
+          "text": "K of spades",
+          "tag": "div",
+          "rect": {
+            "top": 237.65,
+            "left": 294.63,
+            "right": 333.88,
+            "bottom": 292.59,
+            "width": 39.25,
+            "height": 54.94
+          }
+        }
+      ],
+      "crampedTapTargets": [],
+      "deadSpaceLevel": "ok",
+      "nextActionExpectedControls": [
+        "stock action",
+        "strategy"
+      ],
+      "nextActionExpectationMisses": [],
+      "nextActionDisabledExpected": [],
+      "nextActionExpectedMatches": [
+        {
+          "label": "stock action",
+          "action": "stock",
+          "text": "Draw from stock, 24 cards remaining"
+        },
+        {
+          "label": "strategy",
+          "action": "strategy",
+          "text": "Open Strategy"
+        }
+      ],
+      "failureReasons": [],
+      "stability": {
+        "sampleDelayMs": 350,
+        "boardShiftPx": 0,
+        "maxCardShiftPx": 0,
+        "movedCardCount": 0,
+        "matchedCardCount": 7,
+        "beforeCardCount": 29,
+        "afterCardCount": 29,
+        "cardCountChanged": false
+      },
+      "runtimeExceptionCount": 0,
+      "consoleErrorCount": 0,
+      "logErrorCount": 0,
+      "runtimeExceptions": [],
+      "consoleErrors": [],
+      "logErrors": [],
+      "screenshotPath": "docs/analytics/mobile-viewport-audits/2027-01-01-klondike-live-screenshots/klondike-375x812.png"
+    },
+    {
+      "label": "klondike",
+      "path": "/klondike",
+      "url": "https://playklondikeonline.com/klondike",
+      "title": "Klondike Solitaire | Play Online Free — Draw 1 & Draw 3",
+      "h1": "Play Klondike Solitaire Online — Free, Draw 1 & Draw 3",
+      "viewport": {
+        "width": 414,
+        "height": 896,
+        "scrollWidth": 414,
+        "scrollHeight": 11388,
+        "devicePixelRatio": 2
+      },
+      "boardFound": true,
+      "boardRect": {
+        "top": 119.5,
+        "left": 12,
+        "right": 402,
+        "bottom": 491.13,
+        "width": 390,
+        "height": 371.63
+      },
+      "cardCount": 29,
+      "faceCardCount": 7,
+      "backCardCount": 22,
+      "visibleCardCount": 29,
+      "minCardWidth": 44.13,
+      "maxCardWidth": 44.13,
+      "clippedCardCount": 0,
+      "horizontalOverflowPx": 0,
+      "topControlsVisible": true,
+      "bottomControlsVisible": true,
+      "unusedVerticalPx": 404.875,
+      "unusedVerticalPct": 45.2,
+      "cascadeCount": 7,
+      "cascadeCards": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "visibleInteractiveCount": 17,
+      "nextActionPanelCount": 1,
+      "visibleNextActionPanelCount": 1,
+      "nextActionActions": [
+        {
+          "text": "Draw from stock, 24 cards remaining",
+          "action": "stock",
+          "tag": "button",
+          "disabled": false,
+          "rect": {
+            "top": 427.86,
+            "left": 29.2,
+            "right": 203,
+            "bottom": 471.86,
+            "width": 173.8,
+            "height": 44
+          }
+        },
+        {
+          "text": "Open Strategy",
+          "action": "strategy",
+          "tag": "a",
+          "disabled": false,
+          "rect": {
+            "top": 427.86,
+            "left": 211,
+            "right": 384.8,
+            "bottom": 471.86,
+            "width": 173.8,
+            "height": 44
+          }
+        }
+      ],
+      "blockedInteractiveCount": 0,
+      "blockedInteractive": [],
+      "smallTapTargetCount": 3,
+      "crampedTapTargetCount": 0,
+      "smallTapTargets": [
+        {
+          "index": 1,
+          "text": "Switch solitaire game, currently Klondike",
+          "tag": "button",
+          "rect": {
+            "top": 11,
+            "left": 10,
+            "right": 143.94,
+            "bottom": 51.5,
+            "width": 133.94,
+            "height": 40.5
+          }
+        },
+        {
+          "index": 2,
+          "text": "Draw 1",
+          "tag": "button",
+          "rect": {
+            "top": 62.5,
+            "left": 10,
+            "right": 204,
+            "bottom": 98.5,
+            "width": 194,
+            "height": 36
+          }
+        },
+        {
+          "index": 3,
+          "text": "Draw 3",
+          "tag": "button",
+          "rect": {
+            "top": 62.5,
+            "left": 210,
+            "right": 404,
+            "bottom": 98.5,
+            "width": 194,
+            "height": 36
+          }
+        }
+      ],
+      "crampedTapTargets": [],
+      "deadSpaceLevel": "review",
+      "nextActionExpectedControls": [
+        "stock action",
+        "strategy"
+      ],
+      "nextActionExpectationMisses": [],
+      "nextActionDisabledExpected": [],
+      "nextActionExpectedMatches": [
+        {
+          "label": "stock action",
+          "action": "stock",
+          "text": "Draw from stock, 24 cards remaining"
+        },
+        {
+          "label": "strategy",
+          "action": "strategy",
+          "text": "Open Strategy"
+        }
+      ],
+      "failureReasons": [],
+      "stability": {
+        "sampleDelayMs": 350,
+        "boardShiftPx": 0,
+        "maxCardShiftPx": 0,
+        "movedCardCount": 0,
+        "matchedCardCount": 7,
+        "beforeCardCount": 29,
+        "afterCardCount": 29,
+        "cardCountChanged": false
+      },
+      "runtimeExceptionCount": 0,
+      "consoleErrorCount": 0,
+      "logErrorCount": 0,
+      "runtimeExceptions": [],
+      "consoleErrors": [],
+      "logErrors": [],
+      "screenshotPath": "docs/analytics/mobile-viewport-audits/2027-01-01-klondike-live-screenshots/klondike-414x896.png"
+    },
+    {
+      "label": "klondike",
+      "path": "/klondike",
+      "url": "https://playklondikeonline.com/klondike",
+      "title": "Klondike Solitaire | Play Online Free — Draw 1 & Draw 3",
+      "h1": "Play Klondike Solitaire Online — Free, Draw 1 & Draw 3",
+      "viewport": {
+        "width": 768,
+        "height": 1024,
+        "scrollWidth": 768,
+        "scrollHeight": 7885,
+        "devicePixelRatio": 1
+      },
+      "boardFound": true,
+      "boardRect": {
+        "top": 90,
+        "left": 16,
+        "right": 752,
+        "bottom": 500.8,
+        "width": 736,
+        "height": 410.8
+      },
+      "cardCount": 29,
+      "faceCardCount": 7,
+      "backCardCount": 22,
+      "visibleCardCount": 29,
+      "minCardWidth": 74.41,
+      "maxCardWidth": 74.41,
+      "clippedCardCount": 0,
+      "horizontalOverflowPx": 0,
+      "topControlsVisible": true,
+      "bottomControlsVisible": false,
+      "unusedVerticalPx": 523.203125,
+      "unusedVerticalPct": 51.1,
+      "cascadeCount": 7,
+      "cascadeCards": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "visibleInteractiveCount": 14,
+      "nextActionPanelCount": 1,
+      "visibleNextActionPanelCount": 0,
+      "nextActionActions": [],
+      "blockedInteractiveCount": 0,
+      "blockedInteractive": [],
+      "smallTapTargetCount": 1,
+      "crampedTapTargetCount": 0,
+      "smallTapTargets": [
+        {
+          "index": 4,
+          "text": "Switch solitaire game, currently Klondike",
+          "tag": "button",
+          "rect": {
+            "top": 16.25,
+            "left": 16,
+            "right": 149.94,
+            "bottom": 56.75,
+            "width": 133.94,
+            "height": 40.5
+          }
+        }
+      ],
+      "crampedTapTargets": [],
+      "deadSpaceLevel": "n/a",
+      "nextActionExpectedControls": [],
+      "nextActionExpectationMisses": [],
+      "nextActionDisabledExpected": [],
+      "nextActionExpectedMatches": [],
+      "failureReasons": [],
+      "stability": {
+        "sampleDelayMs": 350,
+        "boardShiftPx": 0,
+        "maxCardShiftPx": 0,
+        "movedCardCount": 0,
+        "matchedCardCount": 7,
+        "beforeCardCount": 29,
+        "afterCardCount": 29,
+        "cardCountChanged": false
+      },
+      "runtimeExceptionCount": 0,
+      "consoleErrorCount": 0,
+      "logErrorCount": 0,
+      "runtimeExceptions": [],
+      "consoleErrors": [],
+      "logErrors": [],
+      "screenshotPath": "docs/analytics/mobile-viewport-audits/2027-01-01-klondike-live-screenshots/klondike-768x1024.png"
+    },
+    {
+      "label": "klondike",
+      "path": "/klondike",
+      "url": "https://playklondikeonline.com/klondike",
+      "title": "Klondike Solitaire | Play Online Free — Draw 1 & Draw 3",
+      "h1": "Play Klondike Solitaire Online — Free, Draw 1 & Draw 3",
+      "viewport": {
+        "width": 1440,
+        "height": 3110,
+        "scrollWidth": 1440,
+        "scrollHeight": 9835,
+        "devicePixelRatio": 1
+      },
+      "boardFound": true,
+      "boardRect": {
+        "top": 90,
+        "left": 16,
+        "right": 1184,
+        "bottom": 686.86,
+        "width": 1168,
+        "height": 596.86
+      },
+      "cardCount": 29,
+      "faceCardCount": 7,
+      "backCardCount": 22,
+      "visibleCardCount": 29,
+      "minCardWidth": 113.95,
+      "maxCardWidth": 113.95,
+      "clippedCardCount": 0,
+      "horizontalOverflowPx": 0,
+      "topControlsVisible": true,
+      "bottomControlsVisible": false,
+      "unusedVerticalPx": 2423.140625,
+      "unusedVerticalPct": 77.9,
+      "cascadeCount": 7,
+      "cascadeCards": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "visibleInteractiveCount": 14,
+      "nextActionPanelCount": 1,
+      "visibleNextActionPanelCount": 0,
+      "nextActionActions": [],
+      "blockedInteractiveCount": 0,
+      "blockedInteractive": [],
+      "smallTapTargetCount": 1,
+      "crampedTapTargetCount": 0,
+      "smallTapTargets": [
+        {
+          "index": 4,
+          "text": "Switch solitaire game, currently Klondike",
+          "tag": "button",
+          "rect": {
+            "top": 16.25,
+            "left": 16,
+            "right": 149.94,
+            "bottom": 56.75,
+            "width": 133.94,
+            "height": 40.5
+          }
+        }
+      ],
+      "crampedTapTargets": [],
+      "deadSpaceLevel": "n/a",
+      "nextActionExpectedControls": [],
+      "nextActionExpectationMisses": [],
+      "nextActionDisabledExpected": [],
+      "nextActionExpectedMatches": [],
+      "failureReasons": [],
+      "stability": {
+        "sampleDelayMs": 350,
+        "boardShiftPx": 0,
+        "maxCardShiftPx": 0,
+        "movedCardCount": 0,
+        "matchedCardCount": 7,
+        "beforeCardCount": 29,
+        "afterCardCount": 29,
+        "cardCountChanged": false
+      },
+      "runtimeExceptionCount": 0,
+      "consoleErrorCount": 0,
+      "logErrorCount": 0,
+      "runtimeExceptions": [],
+      "consoleErrors": [],
+      "logErrors": [],
+      "screenshotPath": "docs/analytics/mobile-viewport-audits/2027-01-01-klondike-live-screenshots/klondike-1440x3110.png"
+    }
+  ]
+}

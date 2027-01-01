@@ -575,9 +575,9 @@ export default function KlondikeMistakesToAvoidPage() {
           <ContentBody variant="dark" className="grid gap-4 md:grid-cols-2">
             <ContentLinkCard
               variant="dark"
-              href="/klondike/strategy"
-              title="Klondike Strategy"
-              description="The deeper strategic layer: planning, sequencing, and tempo control."
+              href="/klondike-opening-strategy"
+              title="Klondike Opening Strategy"
+              description="How the opening moves shape the whole game: aces, digging order, and column planning."
             />
             <ContentLinkCard
               variant="dark"
